@@ -9,7 +9,7 @@
 
 # ----------------------------------------------------------------------------------------------------------------
 # build stage
-FROM node:24-slim AS builder
+FROM node:26-slim AS builder
 RUN npm install -g npm
 WORKDIR /app
 
@@ -29,7 +29,7 @@ RUN npm run build
 
 # ----------------------------------------------------------------------------------------------------------------
 # production image
-FROM gcr.io/distroless/nodejs24-debian13 AS runner
+FROM gcr.io/distroless/nodejs26-debian13 AS runner
 
 WORKDIR /app
 
