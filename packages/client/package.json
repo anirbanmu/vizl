@@ -17,8 +17,8 @@
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@tsconfig/svelte": "^5.0.9",
     "hls.js": "^1.7.5",
-    "svelte": "^5.60.2",
-    "svelte-check": "^4.8.0",
-    "vite": "^8.4.2"
+    "svelte": "^5.61.1",
+    "svelte-check": "^4.8.1",
+    "vite": "^8.4.4"
   }
 }

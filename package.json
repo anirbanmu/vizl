@@ -47,9 +47,9 @@
     "eslint-plugin-svelte": "^3.24.1",
     "globals": "^17.15.0",
     "jiti": "^2.7.0",
-    "prettier": "^3.10.2",
-    "rimraf": "^6.1.4",
+    "prettier": "^3.10.3",
+    "rimraf": "^6.1.5",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.75.0"
+    "typescript-eslint": "^8.76.0"
   }
 }
